@@ -153,7 +153,8 @@ Ingrese el valor que deseas convertir:
 
 El valor de 100 USD corresponde al valor final de =>>>> 85950.0 ARS
 ```
-
+### Captura de pantalla de ejemplo de uso
+![Captura del conversor](assets/Challenge-01.png)
 ---
 
 ## 📚 Aprendizajes aplicados
